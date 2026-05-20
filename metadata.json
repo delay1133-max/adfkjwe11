@@ -1,0 +1,6 @@
+{
+  "name": "Hyehwa Gourmet",
+  "description": "정화예술대학교 학생들을 위한 혜화 미식 가이드 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
